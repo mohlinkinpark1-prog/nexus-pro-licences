@@ -1,9 +1,9 @@
 {
   "machineId": "8d87e04e-9b58-4c8c-acf1-d8e152f03da8",
   "fingerprint": "1373481EA217DB0C",
-  "tier": "BASE",
-  "status": "NONE",
-  "issuedAt": "2026-12-14T22:28:41.509Z",
-  "expiresAt": "2026-12-21T22:28:41.509Z",
-  "sig": "cSWHfoODTqZ+DzEnVgYSgRNU+ZrhiyznnBSgp/yC+ABU+dBn2dhoc/q/3Kwo5lLik/0vLoVhJbF/zqbz9MPECg=="
+  "tier": "PRO",
+  "status": "PRO_ACTIVATED",
+  "issuedAt": "2026-12-14T22:52:57.997Z",
+  "expiresAt": "2026-12-21T22:52:57.997Z",
+  "sig": "0uYr4eoAt8Xr7T0w2817C+Qsyhrc8TdEClpqdHHjDnF63h/NX+1rGDJmPp9EgztBktdzBFOW5Bwsof4Gj3AIAw=="
 }
