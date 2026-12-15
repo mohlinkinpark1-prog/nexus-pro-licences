@@ -1,9 +1,1 @@
-{
-  "machineId": "228f5ba2-12cf-4fd0-978e-47ea52e8d5d6",
-  "fingerprint": "FC87856BF4EB260D",
-  "tier": "PRO",
-  "status": "PRO_ACTIVATED",
-  "issuedAt": "2026-12-14T23:24:21.650Z",
-  "expiresAt": "2026-12-21T23:24:21.650Z",
-  "sig": "I/j1Z+O+rBYh1OzYyDNpUXGjTEPVLTBXD5ioeLqsCowwrVFUw+g3ZE3D+PcTD2dOdtl3d/ScfNf+NeI3zwS8BA=="
-}
+{"machineId":"228f5ba2-12cf-4fd0-978e-47ea52e8d5d6","fingerprint":"FC87856BF4EB260D","tier":"PRO","status":"PRO_ACTIVATED","issuedAt":"2026-12-15T22:34:45.478Z","expiresAt":"2026-12-22T22:34:45.478Z","sig":"kyxtbcNiKKPqPklylo7z02E2w7zDJSeVD9h8AVNmKrx7yorw/Q3dmXgdoBpGzTvPEXc9ZqrzqZLgCZRckUK0Bw=="}
